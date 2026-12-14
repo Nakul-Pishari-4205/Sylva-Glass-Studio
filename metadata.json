@@ -1,0 +1,6 @@
+{
+  "name": "Sylva Glass Studio",
+  "description": "An interactive 3D glass terrarium studio with procedural botanical specimens, dynamic sunlight, mist, rain, ambient nature soundscapes, and high-resolution wallpaper export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
